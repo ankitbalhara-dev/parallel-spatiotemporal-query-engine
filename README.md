@@ -2,7 +2,7 @@
 
 A C++ implementation of a **parallel Spatio-Temporal Data Cube Query Engine** that performs **OLAP Dice operations** on a synthetic precipitation dataset. The project utilizes **multithreading (std::thread)** to accelerate query processing and statistical analysis by distributing the workload across multiple CPU cores.
 
----
+
 
 # Table of Contents
 
